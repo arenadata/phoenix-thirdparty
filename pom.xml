@@ -28,7 +28,7 @@
 
   <groupId>org.apache.phoenix.thirdparty</groupId>
   <artifactId>phoenix-thirdparty</artifactId>
-  <version>2.2.0</version>
+  <version>2.2.0.1-4.6.0-0-SNAPSHOT</version>
   <packaging>pom</packaging>
   <name>Apache Phoenix Third-Party Libs</name>
   <description>Packaging of relocated (renamed, shaded) third-party libraries used by Phoenix.</description>
@@ -62,7 +62,7 @@
 
   <properties>
     <rename.offset>org.apache.phoenix.thirdparty</rename.offset>
-    <guava.version>33.4.8-jre</guava.version>
+    <guava.version>33.7.2-jre</guava.version>
     <commons-cli.version>1.10.0</commons-cli.version>
     <protobuf.version>4.32.0</protobuf.version>
   </properties>
